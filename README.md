@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Disruption Recovery & Asset Response Orchestrator
 
 Enterprise multi-agent platform for disruption detection, cascading impact analysis, explainable recovery planning, controller approval, maintenance coordination, traveler notifications, and dynamic replanning.
@@ -51,3 +52,6 @@ Start with **Start Chennai Demo**. The scenario generates a severe-storm runway 
 - CI/CD workflow for backend and frontend validation
 
 See `docs/DEMO_SCRIPT.md`, `docs/ARCHITECTURE.md`, `docs/HLD_LLD.md`, `docs/SECURITY.md`, and `docs/SAMPLE_API.md`.
+=======
+# Designathon-ankitha
+>>>>>>> aa3d43f1a8008e3b72da9553c91d207212e3a18f
