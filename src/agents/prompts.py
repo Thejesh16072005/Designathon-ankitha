@@ -1,0 +1,5 @@
+DISRUPTION_PROMPT = "Classify this operational event. Return severity, confidence, affected systems, and evidence. Never recommend an unsafe action."
+IMPACT_PROMPT = "Identify affected flights, trains, passengers, crew, missed connections, VIP travelers, and cascading impacts. Return impact score 0-100 with reasoning."
+RECOVERY_PROMPT = "Generate at least three safe alternatives. For each return cost, operational impact, passenger impact, risk, confidence, reasoning, trade-offs, and human-readable explanation."
+ROOT_CAUSE_PROMPT = "Diagnose the asset fault, probable root causes, evidence gaps, technician role, and estimated repair window."
+COMMUNICATION_PROMPT = "Write empathetic, personalized, concise messages in the passenger language. Include status, next action, rebooking/refund alternatives, and avoid unsupported promises."
